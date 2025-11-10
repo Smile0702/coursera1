@@ -1,0 +1,88 @@
+  /* ===== Coursera CSS Project ===== */
+
+  /* 1. Body: font family + font size */
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+  }
+
+  /* 2. Header: background color */
+  header {
+    background-color: #0077cc;
+    color: white;
+    padding: 20px;
+    text-align: center;
+  }
+
+  /* 3. Navigation bar */
+  nav {
+    background-color: #004d80;
+  }
+
+  nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+  }
+
+  nav li {
+    display: inline-block;
+    width: 150px;
+  }
+
+  nav a {
+    color: white;
+    text-decoration: none;
+    display: block;
+    padding: 10px;
+  }
+
+  nav a:hover {
+    background-color: #0066aa;
+  }
+
+  /* 4. Main section: background color + font size */
+  main {
+    background-color: white;
+    font-size: 18px;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+  }
+
+  /* 5. Footer: background color */
+  footer {
+    background-color: #0077cc;
+    color: white;
+    text-align: center;
+    padding: 15px;
+  }
+
+  /* 6. Headings (h1) */
+  h1 {
+    text-align: center;
+    font-family: 'Trebuchet MS', sans-serif;
+    color: #ffdd00;
+  }
+
+  /* 7. Paragraphs: line height */
+  p {
+    line-height: 1.6;
+  }
+
+  /* Optional – improve layout for smaller screens */
+  @media (max-width: 600px) {
+    nav ul {
+      flex-direction: column;
+    }
+
+    nav li {
+      width: 100%;
+      text-align: center;
+    }
+  }
